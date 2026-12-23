@@ -1,0 +1,70 @@
+.shop-container {
+    padding: 20px;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.product-card {
+    width: 220px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+}
+
+.price-row {
+    display: flex;
+    gap: 8px;
+    margin: 6px 0;
+}
+
+.discount {
+    font-weight: bold;
+}
+
+.original {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.offer {
+    color: green;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 6px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+.hii {
+    background-color: #FFD700; /* Nalla bright yellow color */
+    color: black;              /* Yellow mela black text clear-a theriyum */
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.mm{
+    font-style: oblique;
+     text-decoration: underline;
+  /* Optional customization */
+  text-decoration-color: #040913;
+  text-decoration-thickness: 2px;
+   text-underline-offset: 4px;
+    /*text-decoration: underline; */
+  text-underline-offset: 8px;
+}

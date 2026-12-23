@@ -1,0 +1,42 @@
+.home{
+    padding: 20px;
+    text-align: center;
+}
+
+.category{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.category1{
+    width: 250px;
+    cursor: pointer;
+}
+
+.category img {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+}
+
+.category card {
+    font-weight: bold;
+    margin-top: 8px;
+}
+.mm{
+    font-style: oblique;
+     text-decoration: underline;
+  /* Optional customization */
+  text-decoration-color: #040913;
+  text-decoration-thickness: 2px;
+   text-underline-offset: 4px;
+    /*text-decoration: underline; */
+  text-underline-offset: 8px;
+}
+.nn{
+    border-radius: 100%;
+    background-color: beige;
+}

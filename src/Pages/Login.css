@@ -1,0 +1,26 @@
+.login-page {
+    padding: 40px;
+}
+
+.login-box {
+    width: 300px;
+    margin: auto;
+    border: 1px solid gray;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-box input {
+    padding: 8px;
+    border: 1px solid black;
+}
+
+.login-box button {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}

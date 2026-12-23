@@ -1,0 +1,71 @@
+.category-container {
+    padding: 20px;
+}
+
+.category-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.category-buttons button {
+    padding: 6px 14px;
+    border: 1px solid black;
+    background-color: white;
+    cursor: pointer;
+}
+
+.category-buttons .active-btn {
+    background-color: black;
+    color: white;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product-card {
+    width: 220px;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+}
+
+.price-row {
+    display: flex;
+    gap: 8px;
+    margin: 6px 0;
+}
+
+.discount {
+    font-weight: bold;
+}
+
+.original {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.offer {
+    color: green;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 6px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+.nn{
+    background-color: red;
+}
